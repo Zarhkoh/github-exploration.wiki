@@ -1,0 +1,3 @@
+Welcome to the GitHub-Exporation wiki!
+
+Ceci est le wiki qui contiendra la documentation détaillée du projet avec les infos nécessaires pour la configuration, le développement et la mise à jour du projet.....
